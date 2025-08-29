@@ -1,0 +1,6 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1402       1    1402      20672  cons2     197609 10:52:10 /usr/bin/bash
+     1486    1402    1486        476  cons2     197609 10:55:49 /c/Program Files/Java/jdk-24.0.2/bin/java
+     1314       1    1314      15856  cons0     197609 10:40:18 /usr/bin/bash
+     1358       1    1358      21220  cons1     197609 10:41:08 /usr/bin/bash
+     1633    1314    1633      30600  cons0     197609 12:13:32 /usr/bin/PS
